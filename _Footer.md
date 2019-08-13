@@ -1,6 +1,6 @@
 ## Contributions & Credits
 
-To get started contributing to Ziggy, check out [the contribution guide](CONTRIBUTING.md).
+To get started contributing to Ziggy, just Pull Request your code.
 
 - [Daniel Coulbourne](https://twitter.com/DCoulbourne)
 - [Matt Stauffer](https://twitter.com/stauffermatt)
